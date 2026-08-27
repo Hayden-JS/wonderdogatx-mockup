@@ -414,12 +414,18 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
 .field{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
 .field label{font-weight:700;font-size:13.5px;color:var(--navy)}
-.field input,.field textarea{
+.field input,.field textarea,.field select{
   border:1.5px solid var(--line);border-radius:10px;padding:14px 16px;font-family:inherit;font-size:15px;
   background:#fff;transition:border-color .2s ease, box-shadow .2s ease;
 }
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--coral);box-shadow:0 0 0 4px rgba(234,79,71,.12)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--coral);box-shadow:0 0 0 4px rgba(234,79,71,.12)}
 .field textarea{resize:vertical;min-height:120px}
+.field select{
+  appearance:none;-webkit-appearance:none;-moz-appearance:none;color:var(--ink);cursor:pointer;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'><path d='M1 1l6 6 6-6' fill='none' stroke='%2354626f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-repeat:no-repeat;background-position:right 16px center;padding-right:42px;
+}
+.field select:invalid{color:var(--ink-soft)}
 .form-success{display:none;align-items:center;gap:12px;background:#e5f6ec;color:#1e7d46;border:1px solid #b9e6c9;border-radius:10px;padding:16px 18px;font-weight:600;font-size:14.5px;margin-top:16px}
 .form-success.show{display:flex}
 .form-note{font-size:12.5px;color:var(--ink-soft);margin-top:14px}
@@ -1347,7 +1353,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
   <section class="page-hero">
     <div class="container page-hero-inner">
       <span class="breadcrumb"><svg class="icon"><use href="#i-paw"/></svg> Wonder Dog Training — Austin</span>
-      <h1>See What Past Clients Have to Say</h1>
+      <h1>Hear From Our Happy Clients</h1>
       <p>A look at real dogs, real neighborhoods, and real results — filter by training focus to see what's possible for your pup.</p>
       <p>We help service a majority of the Austin Metro area - Pflugerville, Hutto, Bee Cave, Lakeway, Sunset Valley, Buda, Round Rock, Cedar Park, Georgetown included!</p>
     </div>
@@ -1491,21 +1497,48 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
           <form id="contactForm" novalidate>
             <div class="form-row">
               <div class="field">
-                <label for="cf-name">Full Name *</label>
-                <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required>
+                <label for="cf-first-name">First Name *</label>
+                <input type="text" id="cf-first-name" name="firstName" placeholder="First Name" required>
               </div>
               <div class="field">
-                <label for="cf-phone">Phone Number *</label>
-                <input type="tel" id="cf-phone" name="phone" placeholder="(512) 555-0123" required>
+                <label for="cf-last-name">Last Name *</label>
+                <input type="text" id="cf-last-name" name="lastName" placeholder="Last Name" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-phone">Phone *</label>
+                <input type="tel" id="cf-phone" name="phone" placeholder="Phone" required>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email *</label>
+                <input type="email" id="cf-email" name="email" placeholder="Email" required>
               </div>
             </div>
             <div class="field">
-              <label for="cf-email">Email Address *</label>
-              <input type="email" id="cf-email" name="email" placeholder="jane@email.com" required>
+              <label for="cf-area">What Part of town do you live in? *</label>
+              <select id="cf-area" name="area" required>
+                <option value="" disabled selected>Select Closest Location...</option>
+                <option value="Austin">Austin</option>
+                <option value="North (Round Rock, Pflugerville, Cedar Park)">North (Round Rock, Pflugerville, Cedar Park)</option>
+                <option value="REALLY North (Leander, Georgetown, Hutto)">REALLY North (Leander, Georgetown, Hutto)</option>
+                <option value="West (Bee Cave, Steiner Ranch, Lakeway)">West (Bee Cave, Steiner Ranch, Lakeway)</option>
+                <option value="South (Buda, Driftwood, Manchaca)">South (Buda, Driftwood, Manchaca)</option>
+                <option value="East (Del Valle, Manor)">East (Del Valle, Manor)</option>
+              </select>
+            </div>
+            <p class="form-note" style="margin:-10px 0 16px">Note: We service between Buda and Georgetown and Lakeway to Manor and everything in between!</p>
+            <div class="field">
+              <label for="cf-dog-name">Dog's Name *</label>
+              <input type="text" id="cf-dog-name" name="dogName" placeholder="Dog's Name" required>
             </div>
             <div class="field">
-              <label for="cf-message">Tell Us About Your Dog *</label>
-              <textarea id="cf-message" name="message" placeholder="Dog's name, breed, age, and what you'd like help with..." required></textarea>
+              <label for="cf-message">What can we help you and your dog with? *</label>
+              <textarea id="cf-message" name="message" placeholder="Tell us what's going on and what you'd like help with..." required></textarea>
+            </div>
+            <div class="field">
+              <label for="cf-best-time">Best Time to Call Between 9am-6pm? *</label>
+              <input type="text" id="cf-best-time" name="bestTime" placeholder="e.g. Weekdays after 5pm" required>
             </div>
             <button type="submit" class="btn btn-coral btn-block">Schedule My Free Training Evaluation</button>
             <div class="form-success" id="formSuccess"><svg class="icon"><use href="#i-check"/></svg> Thanks! Your request is in — we'll reach out within one business day.</div>
