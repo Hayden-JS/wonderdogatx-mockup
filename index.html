@@ -460,6 +460,9 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
   background-repeat:no-repeat;background-position:right 16px center;padding-right:42px;
 }
 .field select:invalid{color:var(--ink-soft)}
+.field-checkbox{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px}
+.field-checkbox input[type="checkbox"]{flex-shrink:0;width:20px;height:20px;margin-top:2px;accent-color:var(--coral);cursor:pointer}
+.field-checkbox label{font-size:13.5px;color:var(--ink-soft);line-height:1.5;cursor:pointer}
 .form-success{display:none;align-items:center;gap:12px;background:#e5f6ec;color:#1e7d46;border:1px solid #b9e6c9;border-radius:10px;padding:16px 18px;font-weight:600;font-size:14.5px;margin-top:16px}
 .form-success.show{display:flex}
 .form-note{font-size:12.5px;color:var(--ink-soft);margin-top:14px}
@@ -940,47 +943,6 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
     </div>
   </section>
 
-  <section class="pad-sm">
-    <div class="container">
-      <div class="mission-band">
-        <span class="eyebrow">Our Mission</span>
-        <blockquote>"To help every Austin dog and their family build a lifelong bond through real-world, in-home training that fits your life — not the other way around."</blockquote>
-        <cite>— Wonder Dog Training, Austin</cite>
-      </div>
-    </div>
-  </section>
-
-  <section class="pad">
-    <div class="container">
-      <div class="section-head center">
-        <span class="eyebrow">What Makes Us Different</span>
-        <h2>Not Your Average Austin Dog Trainer</h2>
-      </div>
-      <div class="diff-grid">
-        <div class="diff-card">
-          <div class="diff-icon"><svg class="icon"><use href="#i-home"/></svg></div>
-          <h3>True In-Home Method</h3>
-          <p>Every session happens where your dog actually lives, plays, and eats — not a rented studio across town.</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
-          <h3>Whole-Dog Approach</h3>
-          <p>We don't just teach commands. We solve the behavior problems getting in the way of a great life together.</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-icon"><svg class="icon"><use href="#i-mappin"/></svg></div>
-          <h3>Local &amp; Personal</h3>
-          <p>Austin-based and metro-wide — north, south, east, and west — with one-on-one attention every visit.</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-icon"><svg class="icon"><use href="#i-heart"/></svg></div>
-          <h3>Ongoing Support</h3>
-          <p>Training doesn't end at the last session. We stay in your corner with follow-up support as your pup grows.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="pad" style="background:var(--sand)">
     <div class="container">
       <div class="section-head center">
@@ -1023,6 +985,47 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
           <p>Alisha is a graduate of Starmark Academy and is passionate about helping owners build better communication and stronger relationships with their dogs. Having worked extensively with rescue dogs, she has a special place in her heart for the high-energy dogs that keep their owners on their toes.</p>
           <p>Her favorite part of training is watching the moment everything clicks, when owners realize what their dogs are capable of and leave feeling proud of the progress they've made together. At home, Alisha has three dogs who couldn't be more different. Ruger, her 5-year-old Australian Shepherd, is always ready to work. Maria, her 2-year-old Boxer mix, is obsessed with toys and is a total homebody. Jake, a goofy 2-year-old Lab mix, stole her heart while she was training him at Starmark and ended up going home with her.</p>
           <p>When she's not training dogs, you'll usually find Alisha chasing her next adventure outdoors with her pups, traveling, or hunting down the best local coffee shop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad-sm">
+    <div class="container">
+      <div class="mission-band">
+        <span class="eyebrow">Our Mission</span>
+        <blockquote>"To help every Austin dog and their family build a lifelong bond through real-world, in-home training that fits your life — not the other way around."</blockquote>
+        <cite>— Wonder Dog Training, Austin</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">What Makes Us Different</span>
+        <h2>Not Your Average Austin Dog Trainer</h2>
+      </div>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <div class="diff-icon"><svg class="icon"><use href="#i-home"/></svg></div>
+          <h3>True In-Home Method</h3>
+          <p>Every session happens where your dog actually lives, plays, and eats — not a rented studio across town.</p>
+        </div>
+        <div class="diff-card">
+          <div class="diff-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
+          <h3>Whole-Dog Approach</h3>
+          <p>We don't just teach commands. We solve the behavior problems getting in the way of a great life together.</p>
+        </div>
+        <div class="diff-card">
+          <div class="diff-icon"><svg class="icon"><use href="#i-mappin"/></svg></div>
+          <h3>Local &amp; Personal</h3>
+          <p>Austin-based and metro-wide — north, south, east, and west — with one-on-one attention every visit.</p>
+        </div>
+        <div class="diff-card">
+          <div class="diff-icon"><svg class="icon"><use href="#i-heart"/></svg></div>
+          <h3>Ongoing Support</h3>
+          <p>Training doesn't end at the last session. We stay in your corner with follow-up support as your pup grows.</p>
         </div>
       </div>
     </div>
@@ -1764,6 +1767,10 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
             <div class="field">
               <label for="cf-best-time">Best Time to Call Between 9am-6pm? *</label>
               <input type="text" id="cf-best-time" name="bestTime" placeholder="e.g. Weekdays after 5pm" required>
+            </div>
+            <div class="field-checkbox">
+              <input type="checkbox" id="cf-sms-optin" name="smsOptIn" required>
+              <label for="cf-sms-optin">I agree to receive marketing messaging from Wonder Dog Training at the phone number provided above. I understand I will receive messages from them, data rates may apply, reply STOP to opt out.</label>
             </div>
             <button type="submit" class="btn btn-coral btn-block">Schedule My Free Training Evaluation</button>
             <div class="form-success" id="formSuccess"><svg class="icon"><use href="#i-check"/></svg> Thanks! Your request is in — we'll reach out within one business day.</div>
