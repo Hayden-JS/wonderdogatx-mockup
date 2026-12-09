@@ -389,6 +389,15 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .portal-account-col p a{color:var(--navy);font-weight:700;text-decoration:underline}
 .portal-lost{font-size:14px;font-weight:700;color:var(--navy);text-decoration:underline}
 @media (max-width:900px){.portal-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-account{grid-template-columns:1fr}.pt-top{font-size:20px}.pt-bottom{font-size:15px}.pt-icon .icon{width:42px;height:42px}}
+.faq-link{text-decoration:underline;text-underline-offset:3px;color:var(--coral-dark);font-weight:700}
+#contactForm{scroll-margin-top:110px}
+.trust-stars{display:inline-flex;gap:3px;height:32px;align-items:center}
+.trust-item strong:has(.trust-strong-stars){white-space:nowrap}
+@media (max-width:480px){.trust-item strong .trust-strong-stars{font-size:16px!important;letter-spacing:0}}
+.trust-item .trust-stars .icon{width:22px;height:22px;fill:var(--coral)}
+.trust-item strong .trust-strong-stars{letter-spacing:1px;color:var(--navy)!important;font-family:Arial,sans-serif;font-size:20px!important;font-weight:400;vertical-align:2px}
+.story-link{color:var(--coral-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.story-link:hover{color:var(--navy)}
 /* ============ ABOUT PAGE ============ */
 .page-hero{
   color:#fff;padding:80px 0 100px;position:relative;
@@ -828,7 +837,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
   <div class="trust-strip">
     <div class="trust-card">
       <div class="trust-item"><svg class="icon"><use href="#i-dog-grad"/></svg><strong>320+</strong><span>Dogs Trained</span></div>
-      <div class="trust-item"><svg class="icon"><use href="#i-star"/></svg><strong>5.0 Star</strong><span>Average Client Rating</span></div>
+      <div class="trust-item"><span class="trust-stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><strong>5.0 <span class="trust-strong-stars">★★★★★</span></strong><span>Average Client Rating</span></div>
       <div class="trust-item"><svg class="icon"><use href="#i-shield"/></svg><strong>100%</strong><span>Satisfaction Guaranteed</span></div>
       <div class="trust-item"><svg class="icon"><use href="#i-donate"/></svg><strong>$10,000+</strong><span>Given To Local Shelters</span></div>
     </div>
@@ -1060,7 +1069,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
           <h2>Creating Wonderful Dogs Since 2018</h2>
           <p>Wonder Dog Training was founded in 2018 by Corey McDaniel. To become a master trainer, he went to the International School for Dog Trainers at Highland Canine. After seeing why board-and-train and group obedience classes didn't work, he created our in-home obedience training program that started in Memphis, TN.</p>
           <p>In 2020, Courtney started working for Wonder Dog Training as a dog trainer, then moved to Austin and opened up this location in January 2024, with over 320+ dogs trained and counting.</p>
-          <p>Our goal is to help as many dogs and families as possible. Along with our services, we send trainers out weekly to Central Texas SPCA and Texas Humane Heroes to volunteer and train dogs. Since opening, we have given over $10,000 from our proceeds and services to support our community.</p>
+          <p>Our goal is to help as many dogs and families as possible. Along with our services, we send trainers out weekly to <a href="https://www.centraltexasspca.org/" target="_blank" rel="noopener" class="story-link">Central Texas SPCA</a> and <a href="https://humaneheroes.org/" target="_blank" rel="noopener" class="story-link">Texas Humane Heroes</a> to volunteer and train dogs. Since opening, we have given over $10,000 from our proceeds and services to support our community.</p>
         </div>
         <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=700&q=80&auto=format&fit=crop" alt="Wonder Dog Training founder working with a puppy using positive reinforcement">
       </div>
@@ -1408,6 +1417,10 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
           <button class="faq-q">What happens after training ends?<svg class="icon"><use href="#i-chevron"/></svg></button>
           <div class="faq-a"><div class="faq-a-inner">We don't disappear after the last session. Every program includes ongoing support so you can reach out as new situations come up while your dog continues to grow.</div></div>
         </div>
+        <div class="faq-item">
+          <button class="faq-q">How much do your training programs cost?<svg class="icon"><use href="#i-chevron"/></svg></button>
+          <div class="faq-a"><div class="faq-a-inner">All of our programs offer financing options to make payments easier. Visit our pre-qualification links to see if you qualify! We also offer military, senior, and multiple dog discounts. Submit an <a href="#contact" data-link="contact" data-scroll="contactForm" class="faq-link">evaluation form</a> today and our team will send over a list of services with pricing.</div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -1648,7 +1661,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
   <section class="pad">
     <div class="container">
       <div class="reviews-intro">
-        <p>These are real reviews from real Wonder Dog ATX clients on Google and Yelp — shared here with their photos, exactly as they wrote them.</p>
+        <p>These are real reviews from past clients – shared here exactly as they wrote them.</p>
       </div>
 
       <div class="review-list">
