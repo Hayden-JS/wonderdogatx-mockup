@@ -419,6 +419,44 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .service-card.guarantee-card .program-meta{background:rgba(255,255,255,.14);color:#fff}
 .service-card.guarantee-card .service-icon{background:var(--coral);color:#fff}
 .program-meta.program-meta-guar{background:var(--coral);color:#fff}
+/* ============ GALLERY ============ */
+.gal-filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.gal-filters button{font:700 14px 'Barlow',sans-serif;border:1.5px solid var(--line);background:#fff;color:var(--navy);padding:9px 18px;border-radius:100px;cursor:pointer}
+.gal-filters button:hover{border-color:var(--navy)}
+.gal-filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.gal-grid{columns:3 300px;column-gap:20px}
+.gal-item{break-inside:avoid;margin:0 0 20px;border-radius:18px;overflow:hidden;background:var(--sand);box-shadow:var(--shadow-sm);cursor:pointer;position:relative;display:block;width:100%;border:0;padding:0;text-align:left;font:inherit}
+.gal-item img{width:100%;display:block;transition:transform .35s ease}
+.gal-item:hover img{transform:scale(1.03)}
+.gal-item:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.gal-cap{display:block;padding:12px 16px 14px;font-size:14px;color:var(--ink-soft);background:#fff}
+.gal-cap b{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--coral-dark);margin-bottom:3px}
+.gal-badge{position:absolute;top:12px;left:12px;background:rgba(6,48,91,.85);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:100px;display:flex;align-items:center;gap:6px}
+.gal-badge .icon{width:13px;height:13px}
+.gal-play{position:absolute;left:50%;top:var(--play-top,45%);transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.3);font-size:22px;padding-left:4px}
+.gal-ig-tile{aspect-ratio:1/1;background:linear-gradient(135deg,var(--navy),#3873B6);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;font-family:'Barlow Condensed';font-size:22px;font-weight:700;letter-spacing:.5px}
+.gal-ig-tile .icon{width:54px;height:54px}
+.gal-empty{text-align:center;padding:40px 20px;color:var(--ink-soft)}
+.gal-empty .icon{width:44px;height:44px;color:var(--coral);margin-bottom:10px}
+.gal-more{text-align:center;margin-top:10px}
+.gal-social{text-align:center;margin-top:60px;padding-top:44px;border-top:1px dashed var(--line)}
+.gal-social h2{font-size:clamp(26px,3vw,34px);margin-bottom:20px}
+.gal-social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.gal-social-links a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:100px;background:var(--sand);color:var(--navy);font-weight:700;text-decoration:none}
+.gal-social-links a:hover{background:var(--navy);color:#fff}
+.gal-lightbox{position:fixed;inset:0;z-index:9999;background:rgba(3,20,40,.92);display:flex;align-items:center;justify-content:center;padding:60px 70px}
+.gal-lightbox[hidden]{display:none}
+.gal-lb-body{margin:0;max-width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center}
+.gal-lb-media img,.gal-lb-media video{max-width:100%;max-height:calc(100vh - 170px);border-radius:12px;display:block}
+.gal-lb-media iframe{width:min(900px,85vw);aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.gal-lb-media iframe.ig{width:min(480px,85vw);aspect-ratio:auto;height:min(720px,calc(100vh - 170px));background:#fff}
+.gal-lb-body figcaption{color:#e6edf5;margin-top:14px;text-align:center;font-size:15px;max-width:700px}
+.gal-lb-close{position:absolute;top:16px;right:18px;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
+.gal-lb-close .icon{width:28px;height:28px}
+.gal-lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);border:0;color:#fff;font-size:40px;width:52px;height:52px;border-radius:50%;cursor:pointer;line-height:1}
+.gal-lb-nav:hover{background:var(--coral)}
+.gal-lb-prev{left:12px}.gal-lb-next{right:12px}
+@media (max-width:700px){.gal-grid{columns:2 150px;column-gap:12px}.gal-item{margin-bottom:12px;border-radius:14px}.gal-cap{font-size:13px;padding:10px 12px}.gal-lightbox{padding:56px 10px 70px}.gal-lb-nav{top:auto;bottom:12px;transform:none}.gal-play{width:48px;height:48px;font-size:18px}.gal-ig-tile{padding-top:48px;font-size:18px;gap:8px}.gal-ig-tile .icon{width:40px;height:40px}}
 /* ============ ABOUT PAGE ============ */
 .page-hero{
   color:#fff;padding:80px 0 100px;position:relative;
@@ -771,13 +809,14 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
         <a href="#about" data-link="about" class="nav-dd-toggle" aria-haspopup="true">About <svg class="icon nav-dd-chev"><use href="#i-chevron"/></svg></a>
         <div class="nav-dd-menu" role="menu">
           <a href="#about" data-link="about" data-scroll="team" role="menuitem">Meet The Team</a>
+          <a href="#gallery" data-link="gallery" role="menuitem">Gallery</a>
           <a href="#areas" data-link="areas" role="menuitem">Service Areas</a>
         </div>
       </div>
       <a href="#services" data-link="services">Services</a>
       <a href="#reviews" data-link="reviews">Reviews</a>
       <a href="#contact" data-link="contact">Contact</a>
-      <a href="#client-portal" class="nav-portal" data-link="client-portal">Client Portal</a>
+      <a href="https://wonderdogatx.app.clientclub.net/" class="nav-portal" target="_blank" rel="noopener">Client Portal</a>
     </nav>
     <div class="header-actions">
       <a href="tel:+15127780423" class="header-phone"><svg class="icon"><use href="#i-phone"/></svg>(512) 778-0423</a>
@@ -800,11 +839,12 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
     <a href="#home" data-link="home">Home</a>
     <a href="#about" data-link="about">About</a>
     <a href="#about" data-link="about" data-scroll="team" class="mobile-sub">Meet The Team</a>
+    <a href="#gallery" data-link="gallery" class="mobile-sub">Gallery</a>
     <a href="#areas" data-link="areas" class="mobile-sub">Service Areas</a>
     <a href="#services" data-link="services">Services</a>
     <a href="#reviews" data-link="reviews">Reviews</a>
     <a href="#contact" data-link="contact">Contact</a>
-    <a href="#client-portal" data-link="client-portal">Client Portal</a>
+    <a href="https://wonderdogatx.app.clientclub.net/" target="_blank" rel="noopener">Client Portal</a>
   </div>
   <div class="mobile-nav-cta">
     <a href="tel:+15127780423" class="header-phone"><svg class="icon"><use href="#i-phone"/></svg>(512) 778-0423</a>
@@ -2038,46 +2078,60 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
 
 </section>
 
-<!-- ============ CLIENT PORTAL PAGE ============ -->
-<section id="page-client-portal" class="page" aria-label="Client Portal">
+<!-- ============ GALLERY PAGE ============ -->
+<!-- Items come from gallery-media/gallery.js (edit that file to add photos/videos; no HTML changes needed). -->
+<section id="page-gallery" class="page" aria-label="Gallery">
 
-  <section class="portal-hero">
-    <div class="container">
-      <h1>Wonder Dog Tribe Member Login</h1>
-      <div class="portal-hero-btns">
-        <a href="https://wonderdogtraining.com/my-account/" class="portal-btn" target="_blank" rel="noopener">Log In to Member's Area</a>
-        <a href="https://us06web.zoom.us/meeting/register/tZwvcuuhrDopEtGxGcFdbxAUzHdPH1d5YKRi#/registration" class="portal-btn" target="_blank" rel="noopener">Register for a Group Call</a>
-      </div>
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <span class="breadcrumb"><svg class="icon"><use href="#i-paw"/></svg> About — Gallery</span>
+      <h1>The Wonder Dog ATX Gallery</h1>
+      <p>Graduations, group classes, training recaps and good dogs all over Austin. Scroll through our photos and videos, then follow along on social for the latest.</p>
     </div>
   </section>
 
   <section class="pad">
     <div class="container">
-      <div class="portal-tiles">
-          <a class="portal-tile" href="https://wonderdogtraining.com/dog-guides/" target="_blank" rel="noopener"><span class="pt-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 12v6M9 15l3 3 3-3"/></svg></span><span class="pt-bottom">Dog Guides</span></a>
-          <a class="portal-tile" href="https://wonderdogtraining.com/tribe-recs/" target="_blank" rel="noopener"><span class="pt-icon"><svg class="icon"><use href="#i-dog-grad"/></svg></span><span class="pt-bottom">Tribe Recommendations</span></a>
-          <a class="portal-tile" href="https://wonderdogtraining.com/on-leash-refresher-videos/" target="_blank" rel="noopener"><span class="pt-top">On-Leash</span><span class="pt-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#fff" stroke="none"/><path d="M10 8l6 4-6 4z" fill="var(--navy)" stroke="none"/></svg></span><span class="pt-bottom">Refresher Training Videos</span></a>
-          <a class="portal-tile" href="https://wonderdogtraining.com/off-leash-refresher-videos/" target="_blank" rel="noopener"><span class="pt-top">Off-Leash</span><span class="pt-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#fff" stroke="none"/><path d="M10 8l6 4-6 4z" fill="var(--navy)" stroke="none"/></svg></span><span class="pt-bottom">Refresher Training Videos</span></a>
-          <a class="portal-tile" href="https://wonderdogtraining.com/5-membership-puppy-refresher-videos/" target="_blank" rel="noopener"><span class="pt-top">Puppy</span><span class="pt-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#fff" stroke="none"/><path d="M10 8l6 4-6 4z" fill="var(--navy)" stroke="none"/></svg></span><span class="pt-bottom">Refresher Training Videos</span></a>
+      <div class="gal-filters" id="galFilters" role="tablist" aria-label="Filter gallery"></div>
+      <div class="gal-grid" id="galGrid"></div>
+      <div class="gal-empty" id="galEmpty" hidden>
+        <svg class="icon"><use href="#i-paw"/></svg>
+        <p>New photos and videos are on the way. In the meantime, see what the pack is up to on Instagram.</p>
       </div>
+      <div class="gal-more" id="galMoreWrap" hidden><button class="btn btn-outline" id="galMore" type="button">Load More</button></div>
 
-      <h2 class="portal-account-title">Account:</h2>
-      <div class="portal-account">
-        <div class="portal-account-col">
-          <h3>Login</h3>
-          <p>Already a Wonder Dog Tribe member? Log in with your username or email address and password.</p>
-          <a href="https://wonderdogtraining.com/my-account/" class="btn btn-coral" target="_blank" rel="noopener">Log in</a>
-          <a href="https://wonderdogtraining.com/my-account/lost-password/" class="portal-lost" target="_blank" rel="noopener">Lost your password?</a>
-        </div>
-        <div class="portal-account-col">
-          <h3>Register</h3>
-          <p>Your personal data will be used to support your experience throughout this website, to manage access to your account, and for other purposes described in our <a href="#privacy-policy" data-link="privacy-policy">privacy policy</a>.</p>
-          <a href="https://wonderdogtraining.com/my-account/" class="btn btn-outline-navy" target="_blank" rel="noopener">Register</a>
+      <div class="gal-social">
+        <h2>See More on Social</h2>
+        <div class="gal-social-links">
+          <a href="https://www.instagram.com/wonderdogatx/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-instagram"/></svg>Instagram</a>
+          <a href="https://www.tiktok.com/@wonderdogatx" target="_blank" rel="noopener"><svg class="icon"><use href="#i-tiktok"/></svg>TikTok</a>
+          <a href="https://www.facebook.com/people/Wonder-Dog-Training-ATX/61565948284511/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-facebook"/></svg>Facebook</a>
+          <a href="https://www.youtube.com/channel/UCetM4ztTufhT4nR8uZxj9Og" target="_blank" rel="noopener"><svg class="icon"><use href="#i-youtube"/></svg>YouTube</a>
         </div>
       </div>
     </div>
   </section>
 
+  <section class="pad-sm">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-text">
+          <h2>Want Your Pup in Our Next Graduation Photo?</h2>
+          <p>Book your free in-home evaluation and get a custom plan built around your dog and your home.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="#contact" class="btn btn-coral" data-link="contact">Schedule Free Training Evaluation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gal-lightbox" id="galLightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
+    <button class="gal-lb-close" id="galLbClose" aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+    <button class="gal-lb-nav gal-lb-prev" id="galLbPrev" aria-label="Previous">&#8249;</button>
+    <figure class="gal-lb-body"><div class="gal-lb-media" id="galLbMedia"></div><figcaption id="galLbCap"></figcaption></figure>
+    <button class="gal-lb-nav gal-lb-next" id="galLbNext" aria-label="Next">&#8250;</button>
+  </div>
 </section>
 
 <!-- ============ PRIVACY POLICY PAGE ============ -->
@@ -2221,6 +2275,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
   <a href="#contact" class="btn btn-coral btn-sm" data-link="contact">Free Eval</a>
 </div>
 
+<script src="gallery-media/gallery.js"></script>
 <script>
 (function(){
   "use strict";
@@ -2232,11 +2287,11 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
     areas: { title: "Austin Dog Training Service Areas | Wonder Dog Training", desc: "Wonder Dog Training comes to you across the Austin metro — Round Rock, Cedar Park, Georgetown, Pflugerville, Hutto, Manor, Lakeway, Bee Cave, Buda, Sunset Valley & all of Austin." },
     reviews: { title: "Reviews | Wonder Dog Training Austin", desc: "See what our past clients have to say about in-home dog training results across the Austin metro — puppy training, behavior fixes, obedience, and leash manners." },
     contact: { title: "Contact Us | Wonder Dog Training Austin — Free Evaluation", desc: "Schedule a free in-home dog training evaluation in Austin, TX. Call, email, or fill out our form and we'll be in touch within one business day." },
-    "client-portal": { title: "Client Portal | Wonder Dog Training Austin", desc: "Wonder Dog Tribe member login — access your account, refresher training videos, dog guides, and group calls." },
+    gallery: { title: "Gallery | Wonder Dog Training Austin — Photos & Training Videos", desc: "Photos and videos from Wonder Dog ATX: dog training recaps, graduations, group classes and events around Austin, TX." },
     "privacy-policy": { title: "Privacy Policy | Wonder Dog Training Austin", desc: "Read the Wonder Dog Training privacy policy to learn how we collect, use, and protect your personal information." }
   };
 
-  var pages = ["home","about","services","areas","reviews","contact","privacy-policy","client-portal"];
+  var pages = ["home","about","services","areas","reviews","contact","privacy-policy","gallery"];
   var mobileNav = document.getElementById('mobileNav');
 
   function closeMobileNav(){ mobileNav.classList.remove('open'); document.body.style.overflow=''; }
@@ -2244,6 +2299,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
 
   function route(){
     var hash = (window.location.hash || '#home').replace('#','');
+    if(hash === 'client-portal'){ window.location.replace('https://wonderdogatx.app.clientclub.net/'); return; }
     if(pages.indexOf(hash) === -1) hash = 'home';
 
     pages.forEach(function(p){
@@ -2264,7 +2320,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
 
     closeMobileNav();
     var dd = document.querySelector('.main-nav .nav-dd');
-    if(dd) dd.classList.toggle('active', hash === 'about' || hash === 'areas');
+    if(dd) dd.classList.toggle('active', hash === 'about' || hash === 'areas' || hash === 'gallery');
     if(pendingScroll){
       var tgt = document.getElementById(pendingScroll);
       pendingScroll = null;
@@ -2292,10 +2348,68 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
     });
   });
 
+
+  // ============ GALLERY (items from gallery-media/gallery.js) ============
+  (function(){
+    var grid=document.getElementById('galGrid'); if(!grid) return;
+    var items=(window.WD_GALLERY||[]).filter(function(x){return x && x.type;});
+    var filtersEl=document.getElementById('galFilters'), empty=document.getElementById('galEmpty');
+    var moreWrap=document.getElementById('galMoreWrap'), moreBtn=document.getElementById('galMore');
+    var lb=document.getElementById('galLightbox'); document.body.appendChild(lb);
+    var lbMedia=document.getElementById('galLbMedia'), lbCap=document.getElementById('galLbCap');
+    var PAGE=12, shown=PAGE, filter='All', current=[], idx=0;
+    function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+    function isVideo(x){return x.type==='video'||x.type==='youtube'||(x.type==='instagram'&&/\/reel\//.test(x.url||''));}
+    function thumb(x){ if(x.type==='photo') return x.src; if(x.poster) return x.poster; if(x.type==='youtube') return 'https://img.youtube.com/vi/'+x.id+'/hqdefault.jpg'; return ''; }
+    function igEmbed(u){ var m=(u||'').match(/instagram\.com\/(p|reel|tv)\/([^/?#]+)/); return m?'https://www.instagram.com/'+m[1]+'/'+m[2]+'/embed/captioned/':''; }
+    var cats=['All','Photos','Videos']; items.forEach(function(x){ if(x.category && cats.indexOf(x.category)<0) cats.push(x.category); });
+    filtersEl.innerHTML=cats.map(function(c){return '<button type="button" data-f="'+esc(c)+'"'+(c==='All'?' class="on"':'')+'>'+esc(c)+'</button>';}).join('');
+    filtersEl.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; filter=b.getAttribute('data-f'); shown=PAGE;
+      filtersEl.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);}); render(); });
+    function match(x){ if(filter==='All') return true; if(filter==='Photos') return x.type==='photo'; if(filter==='Videos') return isVideo(x); return x.category===filter; }
+    function tile(x,i){
+      var t=thumb(x), cap='<span class="gal-cap">'+(x.category?'<b>'+esc(x.category)+'</b>':'')+esc(x.caption)+'</span>';
+      var badge = x.type==='instagram' ? '<span class="gal-badge"><svg class="icon"><use href="#i-instagram"/></svg>Instagram</span>'
+                : (x.type==='youtube' ? '<span class="gal-badge"><svg class="icon"><use href="#i-youtube"/></svg>Video</span>'
+                : (x.type==='video' ? '<span class="gal-badge">Video</span>' : ''));
+      var play = isVideo(x) ? '<span class="gal-play" aria-hidden="true">&#9654;</span>' : '';
+      var media = t ? '<img src="'+esc(t)+'" alt="'+esc(x.caption||x.category||'Wonder Dog ATX')+'" loading="lazy">'
+                    : '<span class="gal-ig-tile"><svg class="icon"><use href="#i-instagram"/></svg>View on Instagram</span>';
+      return '<button type="button" class="gal-item" data-i="'+i+'" aria-label="Open: '+esc(x.caption||'gallery item')+'">'+badge+media+play+cap+'</button>';
+    }
+    function render(){
+      current=items.filter(match);
+      grid.innerHTML=current.slice(0,shown).map(tile).join('');
+      empty.hidden=current.length>0; moreWrap.hidden=current.length<=shown;
+    }
+    moreBtn.addEventListener('click',function(){ shown+=PAGE; render(); });
+    grid.addEventListener('click',function(e){ var b=e.target.closest('.gal-item'); if(b) open(+b.getAttribute('data-i')); });
+    function open(i){
+      idx=(i+current.length)%current.length; var x=current[idx], h='';
+      if(x.type==='photo') h='<img src="'+esc(x.src)+'" alt="'+esc(x.caption)+'">';
+      else if(x.type==='video') h='<video src="'+esc(x.src)+'" '+(x.poster?'poster="'+esc(x.poster)+'" ':'')+'controls autoplay playsinline></video>';
+      else if(x.type==='youtube') h='<iframe src="https://www.youtube-nocookie.com/embed/'+esc(x.id)+'?autoplay=1&rel=0" title="'+esc(x.caption||'Video')+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      else if(x.type==='instagram') h='<iframe class="ig" src="'+esc(igEmbed(x.url))+'" title="Instagram post" loading="lazy"></iframe>';
+      lbMedia.innerHTML=h; lbCap.textContent=x.caption||'';
+      lb.hidden=false; document.body.style.overflow='hidden'; document.getElementById('galLbClose').focus();
+    }
+    function close(){ lb.hidden=true; lbMedia.innerHTML=''; document.body.style.overflow=''; }
+    document.getElementById('galLbClose').addEventListener('click',close);
+    document.getElementById('galLbPrev').addEventListener('click',function(){open(idx-1);});
+    document.getElementById('galLbNext').addEventListener('click',function(){open(idx+1);});
+    lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+    document.addEventListener('keydown',function(e){ if(lb.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open(idx-1); if(e.key==='ArrowRight') open(idx+1); });
+    window.addEventListener('hashchange',function(){ if(!lb.hidden) close(); });
+    render();
+  })();
+
   // Re-arm the About dropdown once the pointer leaves it
   document.querySelectorAll('.nav-dd').forEach(function(dd){
     dd.addEventListener('mouseleave', function(){ dd.classList.remove('dd-closed'); });
   });
+
+  // Client Portal opens the Go High Level client portal in a new tab; close the mobile menu behind it
+  document.querySelectorAll('.mobile-nav-links a[target="_blank"]').forEach(function(a){ a.addEventListener('click', closeMobileNav); });
 
   // Client Portal: placeholder until the portal URL is set (replace href="#" on [data-portal] links)
   document.querySelectorAll('a[data-portal]').forEach(function(a){
