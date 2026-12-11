@@ -22,6 +22,17 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+{ type: "video",     src: "IMG_4333.mov", category: "Group Classes", caption: "Place or Stay command, with distractions" },
+   
+{ type: "video",     src: "IMG_4331.mov", poster: "gallery-media/photos/FILE.jpg", category: "Group Classes", caption: "On-leash cone work with our owners!" },
+   
+{ type: "video",     
+ src: "IMG_4330.mov", 
+ poster: "gallery-media/photos/FILE.jpg", 
+ category: "Group Classes", 
+ caption: "Outdoor obstacle course work at the park" },
+
+
   { type: "instagram",
     url: "https://www.instagram.com/p/DcBQ4EsEiS5/",
     category: "Graduations",
