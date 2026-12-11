@@ -22,6 +22,10 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+{ type: "photo",     src: "gallery-media/photos/IMG_1898.jpeg", category: "Team", caption: "Puppy playing in a park tube", date: "" },
+
+{ type: "photo",     src: "gallery-media/photos/IMG_9334.jpg", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown", date: "" },
+
 { type: "video",     src: "gallery-media/videos/IMG_4333.mov", category: "Group Classes", caption: "Place or Stay command while ignoring other dogs" },
    
 { type: "video",     src: "gallery-media/videos/IMG_4331.mov", category: "Group Classes", caption: "Handling obstacle course distractions with ease!" },
