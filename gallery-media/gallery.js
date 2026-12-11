@@ -22,6 +22,13 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+{ type: "video",     src: "gallery-media/videos/IMG_4333.mov", category: "Group Classes", caption: "Place or Stay command while ignoring other dogs" },
+   
+{ type: "video",     src: "gallery-media/videos/IMG_4331.mov", category: "Group Classes", caption: "Handling obstacle course distractions with ease!" },
+
+   
+{ type: "video",     src: "gallery-media/videos/IMG_4330.mov", category: "Group Classes", caption: "On-leash cone obstacle course, outdoor group training" },
+
   { type: "instagram",
     url: "https://www.instagram.com/p/DcBQ4EsEiS5/",
     category: "Graduations",
