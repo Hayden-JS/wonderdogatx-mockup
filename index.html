@@ -426,7 +426,9 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .gal-filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .gal-grid{columns:3 300px;column-gap:20px}
 .gal-item{break-inside:avoid;margin:0 0 20px;border-radius:18px;overflow:hidden;background:var(--sand);box-shadow:var(--shadow-sm);cursor:pointer;position:relative;display:block;width:100%;border:0;padding:0;text-align:left;font:inherit}
-.gal-item img{width:100%;display:block;transition:transform .35s ease}
+.gal-item img,.gal-item video.gal-vthumb{width:100%;display:block;transition:transform .35s ease}
+.gal-item video.gal-vthumb{aspect-ratio:16/9;object-fit:cover;background:var(--navy);pointer-events:none}
+.gal-item:hover video.gal-vthumb{transform:scale(1.03)}
 .gal-item:hover img{transform:scale(1.03)}
 .gal-item:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .gal-cap{display:block;padding:12px 16px 14px;font-size:14px;color:var(--ink-soft);background:#fff}
@@ -2373,7 +2375,8 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
                 : (x.type==='youtube' ? '<span class="gal-badge"><svg class="icon"><use href="#i-youtube"/></svg>Video</span>'
                 : (x.type==='video' ? '<span class="gal-badge">Video</span>' : ''));
       var play = isVideo(x) ? '<span class="gal-play" aria-hidden="true">&#9654;</span>' : '';
-      var media = t ? '<img src="'+esc(t)+'" alt="'+esc(x.caption||x.category||'Wonder Dog ATX')+'" loading="lazy">'
+      var media = (x.type==='video' && !x.poster) ? '<video class="gal-vthumb" src="'+esc(x.src)+'#t=0.5" preload="metadata" muted playsinline tabindex="-1" aria-hidden="true"></video>'
+                : t ? '<img src="'+esc(t)+'" alt="'+esc(x.caption||x.category||'Wonder Dog ATX')+'" loading="lazy">'
                     : '<span class="gal-ig-tile"><svg class="icon"><use href="#i-instagram"/></svg>View on Instagram</span>';
       return '<button type="button" class="gal-item" data-i="'+i+'" aria-label="Open: '+esc(x.caption||'gallery item')+'">'+badge+media+play+cap+'</button>';
     }
