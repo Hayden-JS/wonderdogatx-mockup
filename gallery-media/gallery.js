@@ -22,6 +22,8 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+{ type: "video", src: "gallery-media/videos/IMG_4549.mp4", category: "Group Classes", caption: "Holding place while the handler walks away." },
+{ type: "video", src: "gallery-media/videos/IMG_6116.mp4", category: "Group Classes", caption: "Staying calm on place next to the ball pit." },
 { type: "video", src: "gallery-media/videos/IMG_2060.mp4", category: "Dogs", caption: "Playtime with the pups at home." },
 { type: "video", src: "gallery-media/videos/IMG_5755.mp4", category: "Group Classes", caption: "Pack walk on the trail." },
 { type: "video", src: "gallery-media/videos/IMG_4546.mp4", category: "Group Classes", caption: "Place and recall at group class." },
