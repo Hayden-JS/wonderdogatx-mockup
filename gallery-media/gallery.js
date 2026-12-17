@@ -22,11 +22,15 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
-   { type: "video", src: "gallery-media/videos/IMG_1930.mp4", category: "Training Recaps", caption: "Loose-leash walk on the trail downtown." },
-   { type: "video", src: "gallery-media/videos/IMG_5962.mp4", category: "Training Recaps", caption: "Calm leash manners in the driveway." },
-     { type: "video", src: "gallery-media/videos/IMG_5590.mp4", category: "Group Classes", caption: "Hoop work and sits at group class." },
-    { type: "video", src: "gallery-media/videos/IMG_6064.mp4", category: "Training Recaps", caption: "A polite sit at home." },
-    { type: "video", src: "gallery-media/videos/IMG_4333.mp4", category: "Group Classes", caption: "Climbing onto place under the oaks." },
+
+{ type: "video", src: "gallery-media/videos/IMG_6284.mp4", category: "Dogs", caption: "Zoomies and a happy roll in the grass." },
+{ type: "video", src: "gallery-media/videos/IMG_6600.mp4", category: "Training Recaps", caption: "Loose-leash walking on the overlook." },
+{ type: "video", src: "gallery-media/videos/IMG_4330.mp4", category: "Group Classes", caption: "Group class under the oaks." },
+{ type: "video", src: "gallery-media/videos/IMG_1930.mp4", category: "Training Recaps", caption: "Loose-leash walk on the trail downtown." },
+{ type: "video", src: "gallery-media/videos/IMG_5962.mp4", category: "Training Recaps", caption: "Calm leash manners in the driveway." },
+{ type: "video", src: "gallery-media/videos/IMG_5590.mp4", category: "Group Classes", caption: "Hoop work and sits at group class." },
+{ type: "video", src: "gallery-media/videos/IMG_6064.mp4", category: "Training Recaps", caption: "A polite sit at home." },
+{ type: "video", src: "gallery-media/videos/IMG_4333.mp4", category: "Group Classes", caption: "Climbing onto place under the oaks." },
 { type: "video", src: "gallery-media/videos/IMG_4331.mp4", category: "Training Recaps", caption: "" },
   { type: "photo", src: "gallery-media/photos/IMG_0221.webp", category: "Graduations", caption: "Quincy, graduation day! (5/22/25)" },
   { type: "photo", src: "gallery-media/photos/IMG_2676.webp", category: "Graduations", caption: "Quincy and family celebrating graduation in Austin." },
