@@ -424,7 +424,7 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .gal-filters button{font:700 14px 'Barlow',sans-serif;border:1.5px solid var(--line);background:#fff;color:var(--navy);padding:9px 18px;border-radius:100px;cursor:pointer}
 .gal-filters button:hover{border-color:var(--navy)}
 .gal-filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.gal-grid{columns:3 300px;column-gap:20px}
+.gal-grid{display:flex;gap:20px;align-items:flex-start}.gal-col{flex:1 1 0;min-width:0}
 .gal-item{break-inside:avoid;margin:0 0 20px;border-radius:18px;overflow:hidden;background:var(--sand);box-shadow:var(--shadow-sm);cursor:pointer;position:relative;display:block;width:100%;border:0;padding:0;text-align:left;font:inherit}
 .gal-item img,.gal-item video.gal-vthumb{width:100%;display:block;transition:transform .35s ease}
 .gal-item video.gal-vthumb{aspect-ratio:16/9;object-fit:cover;background:var(--navy);pointer-events:none}
@@ -458,7 +458,7 @@ a.hero-badge:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255
 .gal-lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);border:0;color:#fff;font-size:40px;width:52px;height:52px;border-radius:50%;cursor:pointer;line-height:1}
 .gal-lb-nav:hover{background:var(--coral)}
 .gal-lb-prev{left:12px}.gal-lb-next{right:12px}
-@media (max-width:700px){.gal-grid{columns:2 150px;column-gap:12px}.gal-item{margin-bottom:12px;border-radius:14px}.gal-cap{font-size:13px;padding:10px 12px}.gal-lightbox{padding:56px 10px 70px}.gal-lb-nav{top:auto;bottom:12px;transform:none}.gal-play{width:48px;height:48px;font-size:18px}.gal-ig-tile{padding-top:48px;font-size:18px;gap:8px}.gal-ig-tile .icon{width:40px;height:40px}}
+@media (max-width:700px){.gal-grid{gap:12px}.gal-item{margin-bottom:12px;border-radius:14px}.gal-cap{font-size:13px;padding:10px 12px}.gal-lightbox{padding:56px 10px 70px}.gal-lb-nav{top:auto;bottom:12px;transform:none}.gal-play{width:48px;height:48px;font-size:18px}.gal-ig-tile{padding-top:48px;font-size:18px;gap:8px}.gal-ig-tile .icon{width:40px;height:40px}}
 .clients-card .cc-offers{display:flex;flex-direction:column;gap:10px;margin-top:18px}
 .cc-offer{display:flex;align-items:center;flex-wrap:wrap;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:10px 14px}
 .cc-offer strong{font-family:'Barlow Condensed';font-size:18px;color:#fff;margin-right:auto}
@@ -2101,7 +2101,7 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
         <svg class="icon"><use href="#i-paw"/></svg>
         <p>New photos and videos are on the way. In the meantime, see what the pack is up to on Instagram.</p>
       </div>
-      <div class="gal-more" id="galMoreWrap" hidden><button class="btn btn-outline" id="galMore" type="button">Load More</button></div>
+      <div class="gal-more" id="galMoreWrap" hidden><button class="btn btn-navy" id="galMore" type="button">Load More</button></div>
 
       <div class="gal-social">
         <h2>See More on Social</h2>
@@ -2387,9 +2387,17 @@ footer{background:var(--navy);color:#fff;padding:70px 0 0}
     }
     function render(){
       current=items.filter(match);
-      grid.innerHTML=current.slice(0,shown).map(tile).join('');
+      // Row-first masonry: item 1 -> column 1, item 2 -> column 2, ... so list order = reading order (left to right, top to bottom)
+      var n=cols(), html=[]; for(var c=0;c<n;c++) html.push('');
+      current.slice(0,shown).forEach(function(x,i){ html[i%n]+=tile(x,i); });
+      grid.innerHTML=html.map(function(h){return '<div class="gal-col">'+h+'</div>';}).join('');
+      lastCols=n;
       empty.hidden=current.length>0; moreWrap.hidden=current.length<=shown;
     }
+    var lastCols=0;
+    function cols(){ var w=grid.clientWidth||window.innerWidth; if(window.innerWidth<=700) return 2; return Math.max(1,Math.min(3,Math.floor((w+20)/320))); }
+    window.addEventListener('resize',function(){ if(cols()!==lastCols) render(); });
+    window.addEventListener('hashchange',function(){ setTimeout(function(){ if(cols()!==lastCols) render(); },50); });
     moreBtn.addEventListener('click',function(){ shown+=PAGE; render(); });
     grid.addEventListener('click',function(e){ var b=e.target.closest('.gal-item'); if(b) open(+b.getAttribute('data-i')); });
     function open(i){
