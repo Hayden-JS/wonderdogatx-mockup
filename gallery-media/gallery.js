@@ -97,5 +97,21 @@ window.WD_GALLERY = [
 { type: "video", src: "gallery-media/videos/IMG_4543.mp4", category: "Dogs", caption: "Treat time for good pups." },
 { type: "video", src: "gallery-media/videos/IMG_6110.mp4", category: "Group Classes", caption: "Group class by the pond: ball pit and place work." },
 
-
+  { type: "photo", src: "gallery-media/photos/IMG_2459.webp", category: "Group Classes", caption: "The whole crew at group class under the oaks." },
+  { type: "photo", src: "gallery-media/photos/IMG_2456.webp", category: "Events", caption: "Group outing at the colorful park arch." },
+  { type: "photo", src: "gallery-media/photos/IMG_2455.webp", category: "Dogs", caption: "Three fluffy friends in the bluebonnets." },
+  { type: "photo", src: "gallery-media/photos/IMG_2454.webp", category: "Graduations", caption: "Graduation day with the Austin skyline behind." },
+  { type: "photo", src: "gallery-media/photos/IMG_2453.webp", category: "Group Classes", caption: "Group class in the park." },
+  { type: "photo", src: "gallery-media/photos/IMG_2451.webp", category: "Events", caption: "Field trip to the garden center." },
+  { type: "photo", src: "gallery-media/photos/IMG_2450.webp", category: "Events", caption: "The pack among the plants at the garden center." },
+  { type: "photo", src: "gallery-media/photos/IMG_2449.webp", category: "Group Classes", caption: "Group class by Lady Bird Lake with the skyline." },
+  { type: "photo", src: "gallery-media/photos/IMG_2447.webp", category: "Events", caption: "Indoor field trip with the pack." },
+  { type: "photo", src: "gallery-media/photos/IMG_2446.webp", category: "Group Classes", caption: "Handlers and their pups after class." },
+  { type: "photo", src: "gallery-media/photos/DBDA2B8B-EF90-4461-8A97-6CC09FBF9758.webp", category: "Training Recaps", caption: "A lakeside training session." },
+  { type: "photo", src: "gallery-media/photos/C2F2422D-3590-44D4-9C60-13C176A00B6B.webp", category: "Training Recaps", caption: "A happy family and their pup at the park." },
+  { type: "photo", src: "gallery-media/photos/C02C5A4B-3F64-421F-BF4A-F62A5F8E9EF7.webp", category: "Graduations", caption: "Cap on, tongue out: another Wonder Dog graduate!" },
+  { type: "photo", src: "gallery-media/photos/A9CA86B7-165D-455D-B079-974D259E3A93.webp", category: "Training Recaps", caption: "Calm down-stays on the trail." },
+  { type: "photo", src: "gallery-media/photos/E00BD88C-8CA8-47A4-BD5A-F55C0531FF67.webp", category: "Dogs", caption: "Rosie and Dash with the Austin skyline." },
+  { type: "photo", src: "gallery-media/photos/2F73F8D6-6834-4EC8-BF15-AD8FFA756B05.webp", category: "Dogs", caption: "Rosie and Dash at the Texas Capitol." },
+   
 ];
