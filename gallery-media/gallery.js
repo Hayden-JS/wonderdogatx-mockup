@@ -22,6 +22,9 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+
+{ type: "video", src: "gallery-media/videos/IMG_4548.mp4", category: "Group Classes", caption: "Rock-solid place with distractions." },
+{ type: "video", src: "gallery-media/videos/IMG_6089.mp4", category: "Training Recaps", caption: "Neighborhood walk training." },
 { type: "video", src: "gallery-media/videos/IMG_4549.mp4", category: "Group Classes", caption: "Holding place while the handler walks away." },
 { type: "video", src: "gallery-media/videos/IMG_6116.mp4", category: "Group Classes", caption: "Staying calm on place next to the ball pit." },
 { type: "video", src: "gallery-media/videos/IMG_2060.mp4", category: "Dogs", caption: "Playtime with the pups at home." },
@@ -59,7 +62,7 @@ window.WD_GALLERY = [
 { type: "photo", src: "gallery-media/photos/IMG_1128.webp", category: "Dogs", caption: "Couch cuddles after training." },  
    
  { type: "photo", src: "gallery-media/photos/IMG_1898.webp", category: "Team", caption: "Puppy playing in a park tube" },
-  { type: "photo", src: "gallery-media/photos/IMG_9334.webp", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown" },
+{ type: "photo", src: "gallery-media/photos/IMG_9334.webp", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown" },
 { type: "video",     src: "gallery-media/videos/IMG_4333.mov", category: "Group Classes", caption: "Place or Stay command while ignoring other dogs" },
    
 { type: "video",     src: "gallery-media/videos/IMG_4331.mov", category: "Group Classes", caption: "Handling obstacle course distractions with ease!" },
@@ -67,27 +70,32 @@ window.WD_GALLERY = [
    
 { type: "video",     src: "gallery-media/videos/IMG_4330.mov", category: "Group Classes", caption: "On-leash cone obstacle course, outdoor group training" },
 
-  { type: "instagram",
+{ type: "instagram",
     url: "https://www.instagram.com/p/DcBQ4EsEiS5/",
     category: "Graduations",
     caption: "Congratulations Boosie, you're a Wonder Dog! Graduation day with Jesse.",
     date: "2026-08-14" },
 
-  { type: "photo",
+{ type: "photo",
     src: "gallery-media/photos/2026-08-14-boosie-graduation.jpg",
     category: "Graduations",
     caption: "Jesse and Boosie with their graduation certificate.",
     date: "2026-08-14" },
 
-  { type: "photo",
+{ type: "photo",
     src: "gallery-media/photos/group-class-austin.jpg",
     category: "Group Classes",
     caption: "The pack at one of our Austin group classes." },
 
-  { type: "photo",
+{ type: "photo",
     src: "gallery-media/photos/courtney-with-hazel-and-samantha.jpg",
     category: "Team",
     caption: "Courtney with her dogs, Hazel and Samantha." },
+
+{ type: "video", src: "gallery-media/videos/IMG_6135.mp4", category: "Group Classes", caption: "Hoop and place work by the pond." },
+{ type: "video", src: "gallery-media/videos/IMG_4584.mp4", category: "Group Classes", caption: "Place work at the park." },
+{ type: "video", src: "gallery-media/videos/IMG_4543.mp4", category: "Dogs", caption: "Treat time for good pups." },
+{ type: "video", src: "gallery-media/videos/IMG_6110.mp4", category: "Group Classes", caption: "Group class by the pond: ball pit and place work." },
 
 
 ];
