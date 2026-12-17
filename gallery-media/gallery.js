@@ -22,6 +22,26 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
+  { type: "photo", src: "gallery-media/photos/IMG_0221.webp", category: "Graduations", caption: "Quincy, graduation day! (5/22/25)" },
+  { type: "photo", src: "gallery-media/photos/IMG_2676.webp", category: "Graduations", caption: "Quincy and family celebrating graduation in Austin." },
+  { type: "photo", src: "gallery-media/photos/IMG_2215.webp", category: "Graduations", caption: "Another proud graduate and family." },
+  { type: "photo", src: "gallery-media/photos/IMG_0227.webp", category: "Team", caption: "Courtney with her two Wonder Dogs." },
+  { type: "photo", src: "gallery-media/photos/IMG_1484.webp", category: "Group Classes", caption: "Group class under the oaks." },
+  { type: "photo", src: "gallery-media/photos/IMG_7291.webp", category: "Group Classes", caption: "Group class day at the park." },
+  { type: "photo", src: "gallery-media/photos/IMG_0223.webp", category: "Group Classes", caption: "Group class in the park." },
+  { type: "photo", src: "gallery-media/photos/IMG_8264.webp", category: "Group Classes", caption: "The whole pack at group class." },
+  { type: "photo", src: "gallery-media/photos/9206015361905818354.webp", category: "Events", caption: "Field trip to the garden center." },
+  { type: "photo", src: "gallery-media/photos/IMG_6227.webp", category: "Training Recaps", caption: "Too cool for school." },
+  { type: "photo", src: "gallery-media/photos/IMG_0222.webp", category: "Training Recaps", caption: "Playground confidence training." },
+  { type: "photo", src: "gallery-media/photos/IMG_0226.webp", category: "Dogs", caption: "A perfect down-stay with the Austin skyline behind." },
+  { type: "photo", src: "gallery-media/photos/FullSizeRender.webp", category: "Dogs", caption: "Calm and settled on the boardwalk downtown." },
+  { type: "photo", src: "gallery-media/photos/IMG_3303.webp", category: "Training Recaps", caption: "Polite greetings by the lake." },
+  { type: "photo", src: "gallery-media/photos/IMG_9245.webp", category: "Training Recaps", caption: "A relaxed down at the picnic tables." },
+  { type: "photo", src: "gallery-media/photos/IMG_0224.webp", category: "Training Recaps", caption: "Off-leash on the trail." },
+  { type: "photo", src: "gallery-media/photos/IMG_1401.webp", category: "Dogs", caption: "Pure joy on the trail." },
+  { type: "photo", src: "gallery-media/photos/IMG_1938.webp", category: "Training Recaps", caption: "Place training at home." },
+{ type: "photo", src: "gallery-media/photos/IMG_1128.webp", category: "Dogs", caption: "Couch cuddles after training." },  
+   
 { type: "photo",     src: "gallery-media/photos/IMG_1898.jpeg", category: "Team", caption: "Puppy playing in a park tube", date: "" },
 
 { type: "photo",     src: "gallery-media/photos/IMG_9334.jpg", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown", date: "" },
