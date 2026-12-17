@@ -42,10 +42,8 @@ window.WD_GALLERY = [
   { type: "photo", src: "gallery-media/photos/IMG_1938.webp", category: "Training Recaps", caption: "Place training at home." },
 { type: "photo", src: "gallery-media/photos/IMG_1128.webp", category: "Dogs", caption: "Couch cuddles after training." },  
    
-{ type: "photo",     src: "gallery-media/photos/IMG_1898.jpeg", category: "Team", caption: "Puppy playing in a park tube", date: "" },
-
-{ type: "photo",     src: "gallery-media/photos/IMG_9334.jpg", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown", date: "" },
-
+ { type: "photo", src: "gallery-media/photos/IMG_1898.webp", category: "Team", caption: "Puppy playing in a park tube" },
+  { type: "photo", src: "gallery-media/photos/IMG_9334.webp", category: "Team", caption: "Samantha and Hazel by the famous atx statue downtown" },
 { type: "video",     src: "gallery-media/videos/IMG_4333.mov", category: "Group Classes", caption: "Place or Stay command while ignoring other dogs" },
    
 { type: "video",     src: "gallery-media/videos/IMG_4331.mov", category: "Group Classes", caption: "Handling obstacle course distractions with ease!" },
