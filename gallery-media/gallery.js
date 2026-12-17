@@ -22,7 +22,9 @@ window.WD_GALLERY = [
   // { type: "instagram", url: "https://www.instagram.com/p/POST_ID/", poster: "gallery-media/photos/FILE.jpg", category: "Events", caption: "" },
   // ---- Each block ends with a comma. Newest items first. ----
 
-
+{ type: "video", src: "gallery-media/videos/IMG_4546.mp4", category: "Group Classes", caption: "Place and recall at group class." },
+{ type: "video", src: "gallery-media/videos/IMG_2059.mp4", category: "Dogs", caption: "Couch playtime." },
+{ type: "video", src: "gallery-media/videos/IMG_6114.mp4", category: "Group Classes", caption: "Ball pit confidence work." },
 { type: "video", src: "gallery-media/videos/IMG_6284.mp4", category: "Dogs", caption: "Zoomies and a happy roll in the grass." },
 { type: "video", src: "gallery-media/videos/IMG_6600.mp4", category: "Training Recaps", caption: "Loose-leash walking on the overlook." },
 { type: "video", src: "gallery-media/videos/IMG_4330.mp4", category: "Group Classes", caption: "Group class under the oaks." },
